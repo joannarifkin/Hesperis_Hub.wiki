@@ -6,7 +6,7 @@
 
 Many programs are disproportionately slowed down contig names that are complex or contain special characters.
 
-`Cleanup_seq_names.txt`(https://github.com/joannarifkin/Hesperis_Hub/blob/main/Annotation/Cleanup_seq_names.txt) contains instructions to simplify sequence names.
+[`Cleanup_seq_names.txt`](https://github.com/joannarifkin/Hesperis_Hub/blob/main/Annotation/Cleanup_seq_names.txt) contains instructions to simplify sequence names.
 
 ### Contig cropping
 
