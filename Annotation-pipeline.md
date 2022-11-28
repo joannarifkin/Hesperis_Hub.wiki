@@ -12,7 +12,7 @@ Many programs are disproportionately slowed down contig names that are complex o
 
 Many programs are disproportionately slowed down by large numbers of contigs / genome fragments. Most small fragments are difficult to assemble and likely contain mostly repetitive sequence anyway. The original assembly contained contig lengths. 
 
-`toss_small_contigs.txt`(https://github.com/joannarifkin/Hesperis_Hub/blob/main/Annotation/toss_small_contigs.txt) contains instructions to remove all contigs under index 46 (i.e. under 1MB). 
+[`toss_small_contigs.txt`](https://github.com/joannarifkin/Hesperis_Hub/blob/main/Annotation/toss_small_contigs.txt) contains instructions to remove all contigs under index 46 (i.e. under 1MB). 
 
 
 ### Indexing
