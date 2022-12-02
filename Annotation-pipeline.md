@@ -29,4 +29,18 @@ Many programs are disproportionately slowed down by large numbers of contigs / g
 
 We used Trinity's normalization pipeline to normalize reads from all samples, increasing computational efficiency by eliminating redundancy. [`Trinity_normalize_reads_array.sh`](https://github.com/joannarifkin/Hesperis_Hub/blob/main/Transcriptome_assemblies/Trinity_normalize_reads_array.sh) and the additional "leftovers" normalization array call an array job to run Trinity in "--just-normalize-reads" mode for each transcriptome sample. Normalized reads were used for all transcriptome assemblies, i.e. both the _de novo_ assemblies and as evidence for the BRAKER pipeline.
 
+### Alignment
 
+We performed genome-guided alignments with Trinity and used RNA evidence to support BRAKER's gene predictions. To align RNA sequences, we used [STAR](https://github.com/alexdobin/STAR) in 2-pass mode. 
+
+We performed separate alignments for pre- and post-normalization reads, and to the "big_contigs" and untrimmed assembly. 
+
+### Genome-guided assembly with Trinity
+
+### De novo assembly with Velvet
+
+### De novo assembly with TransABySS
+
+### De novo assembly with SPAdes
+
+### Assembly filtering with Evidential Gene
