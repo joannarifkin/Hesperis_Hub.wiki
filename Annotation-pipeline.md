@@ -37,6 +37,8 @@ We performed separate alignments for pre- and post-normalization reads, and to t
 
 ### Genome-guided assembly with Trinity
 
+For the genome-guided Trinity assembly, we [merged alignment files](https://github.com/joannarifkin/Hesperis_Hub/blob/main/Transcriptome_assemblies/samtools_merge.txt) and [ran an assembly](https://github.com/joannarifkin/Hesperis_Hub/blob/main/Transcriptome_assemblies/Trinity_genome_guided_all_normalized_merged_bam.sh) with all normalized reads (~427 million total). 
+
 ### De novo assembly with Velvet
 
 ### De novo assembly with TransABySS
