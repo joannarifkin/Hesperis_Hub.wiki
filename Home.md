@@ -18,6 +18,6 @@ An annotated bibliography of *Hesperis* research.
 
 The analyses performed to generate data for our _Hesperis_ publications
 
-###[Annotation pipeline](https://github.com/joannarifkin/Hesperis_Hub/wiki/Annotation-pipeline)
+### [Annotation pipeline](https://github.com/joannarifkin/Hesperis_Hub/wiki/Annotation-pipeline)
 
 Materials related to the TE and genome annotations for *H. matronalis*
