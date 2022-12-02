@@ -13,3 +13,11 @@ Profiles of *Hesperis matronalis* and other species, including distributions, ge
 ## [Publications](https://github.com/joannarifkin/Hesperis_Hub/wiki/Publications)
 
 An annotated bibliography of *Hesperis* research.
+
+## Analyses
+
+The analyses performed to generate data for our _Hesperis_ publications
+
+###[Annotation pipeline](https://github.com/joannarifkin/Hesperis_Hub/wiki/Annotation-pipeline)
+
+Materials related to the TE and genome annotations for *H. matronalis*
